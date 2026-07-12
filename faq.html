@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAQ – IntervuMate</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px; line-height: 1.7; color: #1c1c1e; background: #f2f2f7;
+    }
+    .container { max-width: 720px; margin: 0 auto; padding: 48px 24px 80px; }
+    header { text-align: center; margin-bottom: 48px; }
+    header .badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: linear-gradient(135deg, #5856d6, #0d9488);
+      color: #fff; font-size: 13px; font-weight: 600; letter-spacing: .4px;
+      padding: 6px 16px; border-radius: 20px; margin-bottom: 20px;
+    }
+    header h1 { font-size: 34px; font-weight: 700; color: #000; margin-bottom: 8px; }
+    header p { font-size: 16px; color: #636366; }
+    .card {
+      background: #fff; border-radius: 16px; padding: 32px; margin-bottom: 20px;
+      box-shadow: 0 1px 3px rgba(0,0,0,.08);
+    }
+    h2 {
+      font-size: 20px; font-weight: 700; color: #000; margin-bottom: 16px;
+      padding-bottom: 10px; border-bottom: 2px solid #f2f2f7;
+    }
+    .faq-item { border-bottom: 1px solid #f2f2f7; padding: 18px 0; }
+    .faq-item:last-child { border-bottom: none; padding-bottom: 0; }
+    .faq-item summary {
+      display: block; cursor: pointer; font-weight: 600; color: #000;
+      list-style: none; position: relative; padding-right: 28px;
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after {
+      content: "+"; position: absolute; right: 0; top: 0;
+      font-size: 20px; font-weight: 400; color: #0d9488; transition: transform .2s;
+    }
+    .faq-item[open] summary::after { content: "\2212"; }
+    .faq-item .answer {
+      margin-top: 10px; color: #3a3a3c; font-size: 15px; line-height: 1.7;
+    }
+    .faq-item .answer p { margin-bottom: 10px; }
+    .faq-item .answer p:last-child { margin-bottom: 0; }
+    .tag {
+      display: inline-block; font-size: 11px; font-weight: 600; letter-spacing: .3px;
+      padding: 3px 8px; border-radius: 6px; margin-right: 6px; vertical-align: middle;
+    }
+    .tag-general { background: #e0f0ff; color: #007aff; }
+    .tag-premium { background: #f0e6ff; color: #5856d6; }
+    .tag-ai { background: #e6f9e6; color: #248a24; }
+    .tag-account { background: #ffe5e5; color: #d00; }
+    .highlight {
+      background: #f0f7ff; border-left: 4px solid #0d9488;
+      border-radius: 0 10px 10px 0; padding: 14px 18px; margin-top: 10px;
+      font-size: 14px; color: #1c1c1e;
+    }
+    a { color: #0d9488; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer { text-align: center; font-size: 13px; color: #8e8e93; margin-top: 48px; }
+    .contact-box {
+      background: linear-gradient(135deg, #f0f7ff, #e8f0ff);
+      border: 1px solid #0d9488; border-radius: 12px;
+      padding: 24px; text-align: center; margin: 8px 0;
+    }
+    .contact-box p { margin: 0 0 12px; color: #1c1c1e; font-size: 15px; }
+    .btn {
+      display: inline-block; background: linear-gradient(135deg, #0d9488, #5856d6);
+      color: #fff; font-size: 15px; font-weight: 600;
+      padding: 12px 28px; border-radius: 12px; text-decoration: none;
+    }
+    .btn:hover { opacity: .9; }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <header>
+    <div class="badge">IntervuMate FAQ</div>
+    <h1>Frequently Asked Questions</h1>
+    <p>Everything you need to know about AI-powered interview preparation.</p>
+  </header>
+
+  <!-- Getting Started -->
+  <div class="card">
+    <h2>Getting Started</h2>
+
+    <details class="faq-item">
+      <summary><span class="tag tag-general">GENERAL</span> What is IntervuMate?</summary>
+      <div class="answer">
+        <p>IntervuMate is an AI-powered interview preparation app for iOS. It listens to interview questions in real-time using your device's microphone, detects questions via speech recognition, and generates smart, contextual answers using AI.</p>
+        <p>Whether you're preparing for a technical interview, behavioral interview, or case study, IntervuMate helps you practice articulating confident, well-structured answers.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary><span class="tag tag-general">GENERAL</span> How does IntervuMate work?</summary>
+      <div class="answer">
+        <p>Here's how a typical session works:</p>
+        <p><strong>1. Start a session</strong> — Tap the microphone button to begin listening.</p>
+        <p><strong>2. Question detection</strong> — IntervuMate uses Apple's on-device speech recognition to transcribe audio and detect when an interview question is asked.</p>
+        <p><strong>3. AI answer generation</strong> — The detected question is sent to our AI service, which generates a tailored, professional answer.</p>
+        <p><strong>4. Review</strong> — Questions and answers appear in real-time on screen. After the session, they're saved to your session history for review.</p>
+        <div class="highlight">Your audio is processed on-device using Apple's Speech framework. No audio recordings are stored or transmitted.</div>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary><span class="tag tag-general">GENERAL</span> Do I need to create an account?</summary>
+      <div class="answer">
+        <p>No. IntervuMate works without an account. You can start practicing immediately after downloading the app.</p>
+        <p>However, signing in with <strong>Apple</strong> or <strong>Google</strong> unlocks cloud sync — your session history is backed up and accessible across all your devices. Without an account, sessions are stored only on your device and will be lost if you delete the app.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary><span class="tag tag-general">GENERAL</span> What permissions does IntervuMate need?</summary>
+      <div class="answer">
+        <p>IntervuMate requires only two permissions:</p>
+        <p><strong>Microphone</strong> — To listen for interview questions during a session.</p>
+        <p><strong>Speech Recognition</strong> — To convert spoken audio to text on-device.</p>
+        <p>Both permissions are requested when you start your first session. You can revoke them at any time in your iPhone's Settings.</p>
+        <div class="highlight">IntervuMate does not access your camera, photo library, contacts, or location.</div>
+      </div>
+    </details>
+  </div>
+
+  <!-- AI & Answers -->
+  <div class="card">
+    <h2>AI &amp; Answers</h2>
+
+    <details class="faq-item">
+      <summary><span class="tag tag-ai">AI</span> How accurate are the AI-generated answers?</summary>
+      <div class="answer">
+        <p>IntervuMate's AI generates high-quality, professionally structured answers based on best practices for common interview questions. However, AI answers are meant as <strong>starting points for practice</strong>.</p>
+        <p>We recommend personalizing every answer with your own experiences, metrics, and specific examples. The best interview answers combine AI structure with your authentic story.</p>
+        <div class="highlight">Tip: Use the AI answer as a framework, then adapt it with your real accomplishments and numbers.</div>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary><span class="tag tag-ai">AI</span> Can I use my resume for better answers?</summary>
+      <div class="answer">
+        <p>Yes. In <strong>Settings &rarr; Resume</strong>, you can paste your resume text. IntervuMate will use this context to generate personalized answers that reference your actual skills, experience, and accomplishments.</p>
+        <p>Your resume is stored locally on your device and, if signed in, synced to your cloud profile. It is never shared with third parties beyond the AI service used to generate answers.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary><span class="tag tag-ai">AI</span> Can IntervuMate help with company-specific interviews?</summary>
+      <div class="answer">
+        <p>Yes. In <strong>Settings</strong>, you can set your <strong>target company</strong> and <strong>job role</strong>. The AI will tailor its answers to align with that company's culture, values, and the specific role's requirements.</p>
+        <p>For example, setting "Google" and "Software Engineer" will produce answers that emphasize scalability, system design thinking, and Google's engineering culture.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary><span class="tag tag-ai">AI</span> Does IntervuMate support multiple languages?</summary>
+      <div class="answer">
+        <p>Yes. IntervuMate supports speech recognition and answer generation in multiple languages. The app uses your device's speech recognition locale to detect questions, and the AI can generate answers in the same language.</p>
+        <p>You can change the speech recognition language in <strong>Settings &rarr; Language</strong>.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary><span class="tag tag-ai">AI</span> What are Smart Follow-ups?</summary>
+      <div class="answer">
+        <p>Smart Follow-ups is a premium feature that provides context-aware follow-up answers. When the interviewer asks a follow-up question related to a previous answer, IntervuMate considers the full conversation history to generate a coherent, connected response.</p>
+        <p>This makes your practice sessions feel more like real interviews with natural back-and-forth dialogue.</p>
+      </div>
+    </details>
+  </div>
+
+  <!-- Session & Data -->
+  <div class="card">
+    <h2>Sessions &amp; Data</h2>
+
+    <details class="faq-item">
+      <summary><span class="tag tag-general">GENERAL</span> Where are my sessions stored?</summary>
+      <div class="answer">
+        <p>Session data is always stored locally on your device. If you're signed in, sessions are also synced to the cloud via Firebase for cross-device access.</p>
+        <p><strong>Not signed in:</strong> Sessions are stored only on your device. Deleting the app removes all data permanently.</p>
+        <p><strong>Signed in:</strong> Sessions are backed up to the cloud. Reinstalling the app and signing in restores your history.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary><span class="tag tag-general">GENERAL</span> Can I clear my session history?</summary>
+      <div class="answer">
+        <p>Yes. Go to <strong>Settings &rarr; Clear Session History</strong>. This removes all sessions from your device and, if signed in, from the cloud as well. This action cannot be undone.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary><span class="tag tag-account">ACCOUNT</span> I deleted the app. Is my data gone?</summary>
+      <div class="answer">
+        <p>It depends on whether you were signed in:</p>
+        <p><strong>Signed in:</strong> Your sessions are backed up in the cloud. Reinstall IntervuMate, sign in with the same account, and your history syncs back.</p>
+        <p><strong>Not signed in:</strong> All data is permanently lost when the app is deleted.</p>
+        <div class="highlight">We recommend signing in to protect your session history.</div>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary><span class="tag tag-account">ACCOUNT</span> What happens to my data if I delete my account?</summary>
+      <div class="answer">
+        <p>Requesting account deletion permanently removes all your data from our servers within 30 days. This includes all session history, resume data, and subscription records stored in the cloud.</p>
+        <p>This action <strong>cannot be undone</strong>. Contact us at <a href="mailto:saslabs.corp@gmail.com">saslabs.corp@gmail.com</a> to request account deletion.</p>
+      </div>
+    </details>
+  </div>
+
+  <!-- Subscription & Billing -->
+  <div class="card">
+    <h2>Subscription &amp; Billing</h2>
+
+    <details class="faq-item">
+      <summary><span class="tag tag-premium">PREMIUM</span> What's included in IntervuMate Pro?</summary>
+      <div class="answer">
+        <p>Pro unlocks the full IntervuMate experience:</p>
+        <p><strong>Unlimited Q&A</strong> — No cap on questions and answers (free tier: 25 interactions)</p>
+        <p><strong>Smart Follow-ups</strong> — Context-aware follow-up answer generation</p>
+        <p><strong>Multilingual Support</strong> — Interview prep in any supported language</p>
+        <p><strong>Cloud Sync</strong> — Session history synced across all your devices</p>
+        <p><strong>Resume-Aware Answers</strong> — Personalized responses based on your resume</p>
+        <p><strong>Company-Specific Prep</strong> — Tailored answers for your target company and role</p>
+        <p>Plans: <strong>Monthly</strong> ($12.99/mo) or <strong>Yearly</strong> ($79.99/yr — save 49%). Both include a <strong>7-day free trial</strong>.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary><span class="tag tag-premium">PREMIUM</span> How does the 7-day free trial work?</summary>
+      <div class="answer">
+        <p>When you subscribe to IntervuMate Pro (Monthly or Yearly), you get <strong>7 days of full Pro access for free</strong>. You will not be charged during the trial period.</p>
+        <p>If you cancel before the trial ends, you won't be charged at all. If you don't cancel, your subscription begins automatically after 7 days at the plan price.</p>
+        <p>You can cancel at any time via <strong>iPhone Settings &rarr; Apple ID &rarr; Subscriptions</strong>.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary><span class="tag tag-premium">PREMIUM</span> How do I restore my purchases?</summary>
+      <div class="answer">
+        <p>Open IntervuMate &rarr; <strong>Settings &rarr; Restore Purchases</strong>. Make sure you're signed in with the same Apple ID used for the original purchase.</p>
+        <p>This is useful after reinstalling the app or switching to a new device.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary><span class="tag tag-premium">PREMIUM</span> How do I cancel my subscription?</summary>
+      <div class="answer">
+        <p>On your iPhone, go to <strong>Settings &rarr; tap your name &rarr; Subscriptions &rarr; IntervuMate &rarr; Cancel Subscription</strong>.</p>
+        <p>Your Pro access continues until the end of the current billing period. After that, you revert to the free tier.</p>
+        <p>For refund requests, visit <a href="https://reportaproblem.apple.com" target="_blank">reportaproblem.apple.com</a>.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary><span class="tag tag-premium">PREMIUM</span> What happens when I hit the free tier limit?</summary>
+      <div class="answer">
+        <p>The free tier allows <strong>25 interactions</strong> (questions detected and answered). Once you reach this limit, you'll be prompted to upgrade to IntervuMate Pro to continue using the app.</p>
+        <p>Your existing session history remains accessible even after hitting the limit. You just can't start new sessions until you upgrade.</p>
+      </div>
+    </details>
+  </div>
+
+  <!-- Troubleshooting -->
+  <div class="card">
+    <h2>Troubleshooting</h2>
+
+    <details class="faq-item">
+      <summary><span class="tag tag-general">GENERAL</span> IntervuMate isn't detecting my questions. What should I do?</summary>
+      <div class="answer">
+        <p>Try the following:</p>
+        <p><strong>1.</strong> Make sure Microphone and Speech Recognition permissions are enabled in iPhone Settings.</p>
+        <p><strong>2.</strong> Speak clearly and at a normal pace. Background noise can interfere with detection.</p>
+        <p><strong>3.</strong> Check that the correct language is set in IntervuMate Settings.</p>
+        <p><strong>4.</strong> Ensure your device isn't in Silent Mode (some devices may restrict microphone behavior).</p>
+        <p><strong>5.</strong> Try restarting the session or the app.</p>
+        <div class="highlight">Tip: IntervuMate works best in a quiet environment with clear speech directed toward the device.</div>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary><span class="tag tag-general">GENERAL</span> The AI answers are loading slowly. Why?</summary>
+      <div class="answer">
+        <p>AI answer generation requires an internet connection. Slow responses can be caused by:</p>
+        <p><strong>Weak internet connection</strong> — Try switching between Wi-Fi and cellular data.</p>
+        <p><strong>High server load</strong> — During peak hours, response times may increase slightly.</p>
+        <p>If the issue persists, try restarting the app or checking your network connection.</p>
+      </div>
+    </details>
+  </div>
+
+  <!-- Still need help -->
+  <div class="card">
+    <h2>Still have questions?</h2>
+    <div class="contact-box">
+      <p>Can't find what you're looking for? Reach out to our support team.<br>We typically respond within <strong>24–48 hours</strong>.</p>
+      <a class="btn" href="mailto:saslabs.corp@gmail.com">Email Us</a>
+      <p style="margin-top:14px; font-size:14px; color:#636366;">saslabs.corp@gmail.com</p>
+    </div>
+  </div>
+
+  <!-- Legal links -->
+  <div class="card" style="text-align:center; padding: 24px;">
+    <a href="https://sasilabs.github.io/intervumate/privacy">Privacy Policy</a> &nbsp;&middot;&nbsp;
+    <a href="https://sasilabs.github.io/intervumate/terms">Terms of Service</a> &nbsp;&middot;&nbsp;
+    <a href="https://sasilabs.github.io/intervumate/support">Support</a>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 SAS Labs &middot; IntervuMate iOS Application</p>
+  </footer>
+
+</div>
+</body>
+</html>
